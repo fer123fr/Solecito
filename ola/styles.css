@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #3a0b6f 0%, #1b0538 50%, #2b0b4f 100%);
+    color: #f3e8ff;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+    position: relative;
+    padding: 2rem 1rem;
+    border-radius: 0;
+    background: transparent; 
+}
+
+.title {
+    font-size: clamp(1.5rem, 4vw, 2.25rem);
+    letter-spacing: 1px;
+    color: #ffd6ff;
+    text-shadow: 0 4px 16px rgba(0,0,0,0.35);
+}
+
+.index-page .title {
+    position: relative;
+    z-index: 2;
+}
+
+.subtitle {
+    margin-top: 0.5rem;
+    color: #e6c9f0;
+}
+
+.primary-btn {
+    margin-top: 1.25rem;
+    background: linear-gradient(180deg, #8a2be2 0%, #5b0ba8 100%);
+    color: #fff;
+    border: none;
+    padding: 0.85rem 1.25rem;
+    border-radius: 999px;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(74, 0, 126, 0.28);
+    transition: transform 160ms ease, box-shadow 160ms ease, opacity 200ms ease;
+    display: inline-block;
+    min-width: 160px;
+}
+
+.back-btn {
+    margin-top: 1rem;
+    display: inline-block;
+    z-index: 5;
+    position: relative;
+}
+
+.primary-btn:active {
+    transform: translateY(2px) scale(0.995);
+}
+
+.message {
+    margin-top: 1.5rem;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.06);
+    padding: 1.2rem 1rem;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    color: #f7ebff;
+    transform-origin: top center;
+    transition: opacity 300ms ease, transform 300ms ease, max-height 350ms ease;
+}
+
+.message.hidden {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.995);
+    max-height: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.message h2 {
+    margin-bottom: 0.5rem;
+    color: #fff;
+}
+
+.hearts-canvas {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; 
+    z-index: 0; 
+}
+
+.container > * {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 1.25rem 0.75rem;
+    }
+
+    .primary-btn {
+        display: block;
+        width: calc(100% - 2rem);
+        margin: 1rem auto 0;
+        min-width: 0;
+        padding: 0.95rem 1rem;
+    }
+
+    .subtitle {
+        font-size: 0.95rem;
+    }
+
+    .lead {
+        font-size: 0.95rem;
+        padding: 0 0.75rem;
+    }
+}
+
+a {
+    color: #d18aff;
+    text-decoration: none;
+    transition: color 200ms ease;
+}
